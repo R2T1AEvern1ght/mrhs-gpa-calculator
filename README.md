@@ -1,4 +1,4 @@
-# MRHS GPA Calculator v1.14
+# MRHS GPA Calculator v1.15
 
 An unofficial GPA calculator for school use, based on the 2026–2027 Mainland Regional High School (MRHS) course catalog.
 
@@ -12,7 +12,7 @@ https://r2t1aevern1ght.github.io/mrhs-gpa-calculator/
 2. In Standard mode, add one course to each required area: English, Math, Social Studies, Science, and PE. Electives may be left empty.
 3. Use the catalog buttons to add a course to its matching required area or add any course as an elective. World Languages and all other non-core categories are electives in this calculator.
 4. Course cards show the grade range listed in the 2026–27 MRHS Program of Studies and course selection sheets.
-5. Select “I'm currently in Senior Year and/or SEP” for Senior mode. It requires exactly one English course and one PE course. Electives are optional, with up to six allowed.
+5. Select “I'm currently in Senior Year and/or SEP” for Senior mode. It requires exactly one English course and one PE course. Electives are optional. Up to six courses from any catalog department may be placed in the Electives area. A course placed there does not fill the required English or PE area; each course can be selected only once per period.
 6. Each period supports up to 8 courses. Duplicate courses are not allowed in the same period. Semester courses are generally electives and should be added only to the periods in which they were taken. Course GPA credits are fixed to the catalog. A semester course counts as 0.5 of a 5-credit year course in a full-year estimate. Do not also enter the same grades in Final course grades.
 7. Enter numeric grades from 60.00 to 100.00 with up to two decimal places. The letter rating uses the nearest whole-number score; .5 rounds up. For example, 95.4 displays as A (95), and 83.5 displays as B (84).
 8. The Grade tally shows how many courses have each letter grade in the current period. Pass / Fail courses are not included in the tally.

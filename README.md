@@ -1,4 +1,4 @@
-# MRHS GPA Calculator v1.20
+# MRHS GPA Calculator v1.21
 
 An unofficial GPA calculator for school use, based on the 2026–2027 Mainland Regional High School (MRHS) course catalog.
 
@@ -48,7 +48,7 @@ The outline around each weighted and unweighted GPA card reflects its value. Gol
 
 ## Data and Limitations
 
-The calculator saves grades and course selections locally in your browser. It does not send grades to a server. Use the backup/export controls if you want a separate copy of your data.
+The centered horse logo blends into the page background and inverts for light mode. The calculator saves grades and course selections locally in your browser. It does not send grades to a server. Use the backup/export controls if you want a separate copy of your data.
 
 GPA results are estimates based on the assumptions described in the calculator. They are not official grades or an official GPA calculation from MRHS. Course eligibility may also depend on prerequisites, placement, and counselor approval; check with MRHS for your schedule.
 

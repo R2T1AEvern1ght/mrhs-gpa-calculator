@@ -1,4 +1,4 @@
-# MRHS GPA Calculator v1.22
+# MRHS GPA Calculator v1.23
 
 An unofficial GPA calculator for school use based on the 2026–2027 Mainland Regional High School course catalog.
 

@@ -1,4 +1,4 @@
-# MRHS GPA Calculator v1.13
+# MRHS GPA Calculator v1.14
 
 An unofficial GPA calculator for school use, based on the 2026–2027 Mainland Regional High School (MRHS) course catalog.
 
@@ -12,7 +12,7 @@ https://r2t1aevern1ght.github.io/mrhs-gpa-calculator/
 2. In Standard mode, add one course to each required area: English, Math, Social Studies, Science, and PE. Electives may be left empty.
 3. Use the catalog buttons to add a course to its matching required area or add any course as an elective. World Languages and all other non-core categories are electives in this calculator.
 4. Course cards show the grade range listed in the 2026–27 MRHS Program of Studies and course selection sheets.
-5. Select “I'm currently in Senior Year and/or SEP” for Senior mode. It requires exactly one English course, one PE course, and six electives.
+5. Select “I'm currently in Senior Year and/or SEP” for Senior mode. It requires exactly one English course and one PE course. Electives are optional, with up to six allowed.
 6. Each period supports up to 8 courses. Duplicate courses are not allowed in the same period. Semester courses are generally electives and should be added only to the periods in which they were taken. Course GPA credits are fixed to the catalog. A semester course counts as 0.5 of a 5-credit year course in a full-year estimate. Do not also enter the same grades in Final course grades.
 7. Enter numeric grades from 60.00 to 100.00 with up to two decimal places. The letter rating uses the nearest whole-number score; .5 rounds up. For example, 95.4 displays as A (95), and 83.5 displays as B (84).
 8. The Grade tally shows how many courses have each letter grade in the current period. Pass / Fail courses are not included in the tally.
@@ -31,6 +31,20 @@ https://r2t1aevern1ght.github.io/mrhs-gpa-calculator/
 | 72–75 | D+ | Gray |
 | 68–71 | D | Light gray |
 | 60–67 | F | Light red |
+
+## GPA Outline Colors
+
+The outline around each weighted and unweighted GPA card reflects its value.
+
+| Color | Weighted GPA | Unweighted GPA |
+| --- | --- | --- |
+| Gold | 5.0+ | 4.0 |
+| Purple | 4.75–4.999 | 3.75–3.999 |
+| Blue | 4.5–4.749 | 3.5–3.749 |
+| Light blue | 4.0–4.499 | 3.0–3.499 |
+| Muted green | 3.5–3.999 | 2.5–2.999 |
+| Light muted green | 3.0–3.499 | 2.0–2.499 |
+| Gray | Below 3.0 | Below 2.0 |
 
 ## Data and Limitations
 

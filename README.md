@@ -1,4 +1,4 @@
-# MRHS GPA Calculator v1.19
+# MRHS GPA Calculator v1.20
 
 An unofficial GPA calculator for school use, based on the 2026–2027 Mainland Regional High School (MRHS) course catalog.
 
@@ -34,7 +34,7 @@ https://r2t1aevern1ght.github.io/mrhs-gpa-calculator/
 
 ## GPA Outline Colors
 
-The outline is drawn around the weighted and unweighted GPA numbers themselves. Gold and purple number outlines also have a subtle highlight; the GPA cards keep their normal border.
+The outline around each weighted and unweighted GPA card reflects its value. Gold and purple GPA numbers have a subtle highlight.
 
 | Color | Weighted GPA | Unweighted GPA |
 | --- | --- | --- |

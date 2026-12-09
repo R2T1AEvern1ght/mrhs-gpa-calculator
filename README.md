@@ -1,4 +1,4 @@
-# MRHS GPA Calculator v1.9
+# MRHS GPA Calculator v1.10
 
 An unofficial GPA calculator for school use, based on the 2026–2027 Mainland Regional High School (MRHS) course catalog.
 
@@ -8,7 +8,7 @@ https://r2t1aevern1ght.github.io/mrhs-gpa-calculator/
 
 ## How to Use
 
-1. Open the calculator and select or create an academic period.
+1. Open the calculator and select or create an academic period. The “Made by Evernight” link at the bottom opens the creator’s YouTube channel.
 2. In Standard mode, add one course to each required area: English Class, Math, Social Studies, Science, and PE. Electives may be left empty.
 3. Use the catalog buttons to add a course to its matching required area or add any course as an elective. World Languages and all other non-core categories are electives in this calculator.
 4. Course cards show the grade range listed in the 2026–27 MRHS Program of Studies and course selection sheets.

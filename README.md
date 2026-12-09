@@ -1,6 +1,6 @@
-# MRHS GPA Calculator
+# MRHS GPA Calculator v1.9
 
-An unofficial GPA calculator for school use, based on the 2026–2027 MRHS course catalog.
+An unofficial GPA calculator for school use, based on the 2026–2027 Mainland Regional High School (MRHS) course catalog.
 
 ## Open the Calculator
 
@@ -8,14 +8,15 @@ https://r2t1aevern1ght.github.io/mrhs-gpa-calculator/
 
 ## How to Use
 
-1. Open the calculator website.
-2. Select or create an academic period.
-3. Add courses from the catalog. Each period supports up to 8 courses.
-4. Select exactly one Health & PE course for each period.
-5. Enter a numeric grade from 60.00 to 100.00, with no more than two decimal places.
-6. The letter rating is based on the nearest whole-number score; .5 rounds up. For example, 95.4 displays as A (95), and 83.5 displays as B (84).
-7. The Grade tally shows the number of each letter grade in the current period. Pass / Fail courses are not included in this tally.
-8. Academic Maintenance and ELL Student Mentoring use P/F only and do not count toward GPA.
+1. Open the calculator and select or create an academic period.
+2. In Standard mode, add one course to each required area: English Class, Math, Social Studies, Science, and PE. Electives may be left empty.
+3. Use the catalog buttons to add a course to its matching required area or add any course as an elective. World Languages and all other non-core categories are electives in this calculator.
+4. Course cards show the grade range listed in the 2026–27 MRHS Program of Studies and course selection sheets.
+5. Select “I'm currently in Senior Year and/or SEP (or Demo)” for the more flexible selection mode. It allows the older unrestricted course selection behavior, while still requiring at least one English course and one PE course.
+6. Each period supports up to 8 courses. Duplicate courses are not allowed in the same period.
+7. Enter numeric grades from 60.00 to 100.00 with up to two decimal places. The letter rating uses the nearest whole-number score; .5 rounds up. For example, 95.4 displays as A (95), and 83.5 displays as B (84).
+8. The Grade tally shows how many courses have each letter grade in the current period. Pass / Fail courses are not included in the tally.
+9. Academic Maintenance and ELL Student Mentoring use P/F grades only and do not count toward GPA.
 
 ## Letter Ratings and Colors
 
@@ -33,6 +34,8 @@ https://r2t1aevern1ght.github.io/mrhs-gpa-calculator/
 
 ## Data and Limitations
 
-The calculator saves entered data locally in your browser. It does not send grades to a server.
+The calculator saves grades and course selections locally in your browser. It does not send grades to a server. Use the backup/export controls if you want a separate copy of your data.
 
-GPA results are estimates based on the assumptions described in the calculator. They are not official grades or an official GPA calculation from the school. Check official school information for current course and grading policies.
+GPA results are estimates based on the assumptions described in the calculator. They are not official grades or an official GPA calculation from MRHS. Course eligibility may also depend on prerequisites, placement, and counselor approval; check with MRHS for your schedule.
+
+Official reference: [MRHS 2026–27 Program of Studies and course selection sheets](https://www.mainlandregional.net/apps/pages/index.jsp?uREC_ID=1353071&type=d&pREC_ID=1638341).

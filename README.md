@@ -19,6 +19,7 @@ Open the calculator and choose **Learn more** beside **Made by Evernight** for t
 - The calculator supports Quarter, Semester, and Final course-grade periods, letter-grade tally, three-decimal GPA estimates, CSV export, and JSON backup/import. Semester courses receive a full course weight in Quarter/Semester GPA, while combined annual estimates use their catalog credits and period factors.
 - Surprise Mode is enabled by default and can be turned off in Calculation settings. It hides all four GPA overview cards and lets users reveal either the active-period GPA pair or the combined GPA pair on a separate dark screen. Weighted and unweighted GPA values type in one after the other with their existing tier colors. Users can adjust the typing speed and choose left-to-right or right-to-left reveal direction in Calculation settings; preferences are saved locally.
 - Numeric grades from 0 to 100 accept up to two decimal places; any score below 60 is calculated and displayed as F (60).
+- **Reset to Default** clears entered grades and periods, then restores Calculation settings defaults: PE credits on, grade rounding on, failing-grade bonus off, and Surprise Mode on.
 - Grades and settings are saved locally in the user's browser.
 
 ## Important

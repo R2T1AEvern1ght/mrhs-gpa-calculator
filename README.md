@@ -1,4 +1,4 @@
-# MRHS GPA Calculator v1.23
+# MRHS GPA Calculator v1.24
 
 An unofficial GPA calculator for school use based on the 2026–2027 Mainland Regional High School course catalog.
 
@@ -16,7 +16,7 @@ Open the calculator and choose **Learn more** beside **Made by Evernight** for t
 - Standard course selection requires one course each in English, Math, Social Studies, Science, and PE; electives are optional.
 - Senior Year and/or SEP mode requires one English and one PE, allows up to six optional electives, and supports any catalog course as an elective.
 - Up to eight unique catalog courses can be added per period.
-- The calculator supports Quarter, Semester, and Final course-grade periods, letter-grade tally, three-decimal GPA estimates, CSV export, and JSON backup/import.
+- The calculator supports Quarter, Semester, and Final course-grade periods, letter-grade tally, three-decimal GPA estimates, CSV export, and JSON backup/import. Semester courses receive a full course weight in Quarter/Semester GPA, while combined annual estimates use their catalog credits and period factors.
 - Grades and settings are saved locally in the user's browser.
 
 ## Important

@@ -1,4 +1,4 @@
-# MRHS GPA Calculator v1.26
+# MRHS GPA Calculator v1.27
 
 An unofficial GPA calculator for school use based on the 2026–2027 Mainland Regional High School course catalog.
 
@@ -17,9 +17,9 @@ Open the calculator and choose **Learn more** beside **Made by Evernight** for t
 - Senior Year and/or SEP mode requires one English and one PE, allows up to six optional electives, and supports any catalog course as an elective.
 - Up to eight unique catalog courses can be added per period.
 - The calculator supports Quarter, Semester, and Final course-grade periods, letter-grade tally, three-decimal GPA estimates, CSV export, and JSON backup/import. Semester courses receive a full course weight in Quarter/Semester GPA, while combined annual estimates use their catalog credits and period factors.
-- Surprise Mode is enabled by default and can be turned off in Calculation settings. It hides all four GPA overview cards and lets users reveal either the active-period GPA pair or the combined GPA pair on a separate dark screen. Weighted and unweighted GPA values type in one after the other with their existing tier colors. Users can adjust the typing speed and choose left-to-right or right-to-left reveal direction in Calculation settings; preferences are saved locally.
+- Surprise Mode is enabled by default and can be turned off in Calculation settings. It hides all four GPA overview cards and lets users reveal either the active-period GPA pair or the combined GPA pair on a separate dark screen. An optional Hide live course ratings and GPA values setting conceals per-course ratings, weighted/unweighted points, the grade tally, and period GPA results while showing a green check when an accepted grade is entered. This option is off by default. Weighted and unweighted GPA values type in one after the other with their existing tier colors. Users can adjust the typing speed and choose left-to-right or right-to-left reveal direction in Calculation settings; preferences are saved locally.
 - Numeric grades from 0 to 100 accept up to two decimal places; any score below 60 is calculated and displayed as F (60).
-- **Reset to Default** clears entered grades and periods, then restores Calculation settings defaults: PE credits on, grade rounding on, failing-grade bonus off, and Surprise Mode on.
+- **Reset to Default** clears saved periods and grades, then restores Calculation settings defaults: PE credits on, grade rounding on, failing-grade bonus off, and Surprise Mode on.
 - Grades and settings are saved locally in the user's browser.
 
 ## Important
